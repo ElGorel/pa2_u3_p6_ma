@@ -27,26 +27,30 @@ public static void main(String... args){
        
         @Override
         public int run(String... args){
+
+            String nombrehilo = Thread.currentThread().getName();
+
+            System.out.println("nombre del hilo main  " + nombrehilo);
+            System.out.println("ID: "+ Thread.currentThread().threadId());
+
             
             System.out.println("prueba proyecto nuevo");
             
             Factura f = new Factura();
             f.setFecha(LocalDate.of(2026, 10, 1));
-            f.setNumero("0001-001");
-            f.setRuc("1805223045001");
+            f.setNumero("0001-004");
+            f.setRuc("1485223045001");
 
             Factura f2 = new Factura();
             f.setFecha(LocalDate.of(2026, 11, 1));
-            f.setNumero("0001-002");
-            f.setRuc("1805223045001");
+            f.setNumero("0001-006");
+            f.setRuc("1805245845001");
 
 
 
 
             this.facturaService.guardar(f2);
 
-            Factura f1=this.facturaService.buscarPorId(1);
-            System.out.println(f1.getNumero());
 
 
 
