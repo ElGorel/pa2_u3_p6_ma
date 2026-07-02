@@ -2,7 +2,7 @@ package ec.com.uce;
 
 import java.time.LocalDate;
 
-import ec.com.uce.application.service.FacturaService;
+import ec.com.uce.application.service.FacturaServiceParalelo;
 import ec.com.uce.domain.model.Factura;
 import io.quarkus.runtime.Quarkus;
 import io.quarkus.runtime.QuarkusApplication;
@@ -23,7 +23,7 @@ public static void main(String... args){
     public static class App implements QuarkusApplication{
        
         @Inject
-       private FacturaService facturaService;
+       private FacturaServiceParalelo facturaService;
        
         @Override
         public int run(String... args){
