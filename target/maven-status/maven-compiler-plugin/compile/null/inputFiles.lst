@@ -1,0 +1,11 @@
+C:\Users\fing.labcom\Documents\Av2 MA\AuditoriaInterceptores\src\main\java\ec\com\uce\application\service\AuditoriaService.java
+C:\Users\fing.labcom\Documents\Av2 MA\AuditoriaInterceptores\src\main\java\ec\com\uce\application\service\EstudianteService.java
+C:\Users\fing.labcom\Documents\Av2 MA\AuditoriaInterceptores\src\main\java\ec\com\uce\application\service\interceptors\Auditar.java
+C:\Users\fing.labcom\Documents\Av2 MA\AuditoriaInterceptores\src\main\java\ec\com\uce\application\service\interceptors\AuditoriaInterceptor.java
+C:\Users\fing.labcom\Documents\Av2 MA\AuditoriaInterceptores\src\main\java\ec\com\uce\application\service\interceptors\CrearArchivo.java
+C:\Users\fing.labcom\Documents\Av2 MA\AuditoriaInterceptores\src\main\java\ec\com\uce\application\service\interceptors\CrearArchivoInterceptor.java
+C:\Users\fing.labcom\Documents\Av2 MA\AuditoriaInterceptores\src\main\java\ec\com\uce\domain\model\Auditoria.java
+C:\Users\fing.labcom\Documents\Av2 MA\AuditoriaInterceptores\src\main\java\ec\com\uce\domain\model\Estudiante.java
+C:\Users\fing.labcom\Documents\Av2 MA\AuditoriaInterceptores\src\main\java\ec\com\uce\infrastructure\repository\AuditoriaRepositoryImpl.java
+C:\Users\fing.labcom\Documents\Av2 MA\AuditoriaInterceptores\src\main\java\ec\com\uce\infrastructure\repository\EstudianteRepositoryImpl.java
+C:\Users\fing.labcom\Documents\Av2 MA\AuditoriaInterceptores\src\main\java\ec\com\uce\Main.java
