@@ -13,43 +13,32 @@ import jakarta.inject.Inject;
 @QuarkusMain
 public class Main {
 
+    public static void main(String... args) {
+        Quarkus.run(App.class, args);
+    }
 
-public static void main(String... args){
+    public static class App implements QuarkusApplication {
 
-    Quarkus.run(App.class,args);
+    
 
-
-}
-
-    public static class App implements QuarkusApplication{
-       
         @Inject
-       private ReporteService reporteService;
-       
-        @Override
-        public int run(String... args){
+        private ReporteService reporteService;
 
+        @Override
+        public int run(String... args) throws Exception {
+            
             List<Reporte> lista = new ArrayList<>();
 
-           for(int i = 0;i<10;i++){
+            for(int i=0; i<100000; i++){
+                Reporte r1 = new Reporte();
+                r1.setTexto("Texto de Prueba" + i);
+                lista.add(r1);
+            }
 
-            Reporte r1 = new Reporte();
-            r1.setNombre("reporte");
-            r1.setTexto("reporte creado por el for");
-            lista.add(r1);
-
-
-           }
-
-            
-
-
-            this.reporteService.guardarListaReportes(lista);
-
-
-
+            //this.reporteService.guardarListaReportes(lista);
+            this.reporteService.guardarListaReportesParalelo(lista);
+ 
             return 0;
         }
     }
-
 }

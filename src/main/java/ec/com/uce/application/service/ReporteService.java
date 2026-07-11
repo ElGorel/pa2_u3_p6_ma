@@ -11,34 +11,36 @@ import jakarta.transaction.Transactional;
 @ApplicationScoped
 public class ReporteService {
 
-    @MedirTiempo
-     public void guardarReporte(Reporte reporte){
+    public void guardarReporte(Reporte reporte){
+        String nombreHilo = Thread.currentThread().getName();
+        System.out.println("nombre del hilo Reporte: " + nombreHilo);
+        System.out.println("ID:" + Thread.currentThread().threadId());
         
-        String nombrehiloreporteS = Thread.currentThread().getName();
-
-            System.out.println("nombre del hilo reporteS  " + nombrehiloreporteS);
-        System.out.println("ID: "+ Thread.currentThread().threadId());
-        
-        try {
-            Thread.sleep(3000);
-        } catch (Exception e) {
+        /* try {
+            Thread.sleep(1000); 
+        } catch(Exception e) {
+            e.printStackTrace();
         }
-        
-       
-       
+         */
         reporte.persist();
     }
 
-
     @MedirTiempo
     public void guardarListaReportes(List<Reporte> lista){
-
         for(Reporte p : lista){
             this.guardarReporte(p);
         }
-
-
-
     }
 
+    @MedirTiempo
+    public void guardarListaReportesParalelo(List<Reporte> lista){
+        lista.parallelStream().forEach(repote -> {
+            //aqui programo toda la logica que quiero que se aplique a cada item de la lista
+            this.guardarReporte(repote);
+        });
+    }
+
+    public Reporte buscarReporteporId(Integer id){
+        return Reporte.findById(id);
+    }
 }
